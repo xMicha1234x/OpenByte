@@ -1,0 +1,13 @@
+{
+  "itemGroup.openbyte": "Example Mod Tab",
+  "block.openbyte.example_block": "Example Block",
+  "item.openbyte.example_item": "Example Item",
+
+  "openbyte.configuration.title": "OpenByte Configs",
+  "openbyte.configuration.section.openbyte.common.toml": "OpenByte Configs",
+  "openbyte.configuration.section.openbyte.common.toml.title": "OpenByte Configs",
+  "openbyte.configuration.items": "Item List",
+  "openbyte.configuration.logDirtBlock": "Log Dirt Block",
+  "openbyte.configuration.magicNumberIntroduction": "Magic Number Text",
+  "openbyte.configuration.magicNumber": "Magic Number"
+}
