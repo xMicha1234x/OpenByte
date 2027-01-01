@@ -30,6 +30,7 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.xmicha1234x.openbyte.creativemodetab.ModCreativeModeTabs;
 import org.xmicha1234x.openbyte.item.ModItems;
 
 @Mod(OpenByte.MODID)
@@ -47,6 +48,8 @@ public class OpenByte {
 
         NeoForge.EVENT_BUS.register(this);
 
+        ModCreativeModeTabs.register(modEventBus);
+
         modEventBus.addListener(this::addCreative);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -57,9 +60,7 @@ public class OpenByte {
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if(event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
-            event.accept(ModItems.ram);
-        }
+
     }
 
     @SubscribeEvent
